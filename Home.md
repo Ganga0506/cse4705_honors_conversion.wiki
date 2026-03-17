@@ -11,13 +11,13 @@ The project:
 
 ## Quick Links
 📁 Quick Links  
-- Dataset Details  
-- Data Cleaning & Preprocessing  
-- Neural Network Model   
-- Decision Tree Model  
-- Performance Comparison  
-- Results
-- Future Improvements  
+- [[Dataset Details | Dataset Details ]]
+- [[Data Cleaning & Preprocessing | Data Cleaning & Preprocessing ]]
+- [[Neural Network Model | Neural Network Model]]
+- [[Decision Tree Model | Decision Tree Model]]
+- [[Performance Comparison | Performance Comparison]]
+- [[Results | Results ]]
+- [[Future Improvements | Future Improvements]]
 
 ## Purpose of the Project
 The main goals are to:
