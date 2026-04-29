@@ -13,6 +13,9 @@ Categories:
 
 Purpose: determine academic state, not courses
 
+***
+
+
 ###  2. Course Recommendation Model
 Input: Year, Major, Concentration, Course Load
 Output: Course strategy label + Courses selected based on probability
