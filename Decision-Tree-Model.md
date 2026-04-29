@@ -1,5 +1,8 @@
 # Two-Model Design
 
+***
+
+
 ### 1. GPA Advisory Model
 Input: GPA, Year, Major, Concentration
 Output: Academic status category
