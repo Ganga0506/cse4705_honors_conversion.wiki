@@ -1,6 +1,6 @@
-### Two-Model Design
+#Two-Model Design
 
-# 1. GPA Advisory Model
+### 1. GPA Advisory Model
 Input: GPA, Year, Major, Concentration
 Output: Academic status category
 
@@ -13,7 +13,7 @@ ACCELERATE_TO_OPPORTUNITIES
 
 Purpose: determine academic state, not courses
 
-#  2. Course Recommendation Model
+###  2. Course Recommendation Model
 Input: Year, Major, Concentration, Course Load
 Output: Course strategy label + Courses selected based on probability
 
