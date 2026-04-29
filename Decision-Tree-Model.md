@@ -1,6 +1,5 @@
 # Two-Model Design
 
-***
 
 
 ### 1. GPA Advisory Model
