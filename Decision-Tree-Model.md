@@ -1,4 +1,4 @@
-#Two-Model Design
+# Two-Model Design
 
 ### 1. GPA Advisory Model
 Input: GPA, Year, Major, Concentration
