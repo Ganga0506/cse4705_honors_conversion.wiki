@@ -5,23 +5,7 @@
 <p>Academic advising chatbot component built with Random Forest classifiers.
 Two separate models handle two distinct advising tasks: GPA intervention and course recommendation.</p>
 </blockquote>
-<hr>
-<h2>Table of Contents</h2>
-<ol>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#1-system-overview">System Overview</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#2-input-features">Input Features</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#3-gpa-model">GPA Model</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#4-course-model">Course Model</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#5-all-labels--gpa">All Labels — GPA</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#6-all-labels--course">All Labels — Course</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#7-all-courses-by-label">All Courses by Label</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#8-encoding-maps">Encoding Maps</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#9-how-prediction-works">How Prediction Works</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#10-training-data-summary">Training Data Summary</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#11-file-reference">File Reference</a></li>
-<li><a href="https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#12-how-to-run">How to Run</a></li>
-</ol>
-<hr>
+
 <h2>1. System Overview</h2>
 <p>The system exposes a single entry point: <code>recommend(inputs)</code> in <code>decision_tree.py</code>. It routes to one of two pipelines based on the topic string passed as the first argument.</p>
 <pre><code>recommend(["gpa_help", gpa, major, concentration, year])
