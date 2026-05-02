@@ -104,7 +104,7 @@ The decision tree uses two JSON files generated synthetically. These are used to
 | SUSTAIN_AND_OPTIMIZE | 656 | 3.00 – 3.49 |
 | ACCELERATE_TO_OPPORTUNITIES | 628 | 3.50 – 3.99 |
 
-GPA ranges are non-overlapping by design — labels are assigned by hard thresholds. This is a known limitation and the primary reason the decision tree achieves artificially perfect metrics (see [[Performance Comparison](https://claude.ai/chat/Performance-Comparison)](Performance-Comparison)).
+GPA ranges are non-overlapping by design — labels are assigned by hard thresholds. This is a known limitation and the primary reason the decision tree achieves artificially perfect metrics.
 
 ### Course dataset — `course_data.json`
 
