@@ -66,22 +66,6 @@ recommend(["course_recommendation", "CSE", "Artificial Intelligence", "Hard", "C
 
 ---
 
-## Table of Contents
-
-1. [[System Overview](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#1-system-overview)](#1-system-overview)
-2. [[Input Features](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#2-input-features)](#2-input-features)
-3. [[GPA Model](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#3-gpa-model)](#3-gpa-model)
-4. [[Course Model](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#4-course-model)](#4-course-model)
-5. [[All Labels — GPA](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#5-all-labels--gpa)](#5-all-labels--gpa)
-6. [[All Labels — Course](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#6-all-labels--course)](#6-all-labels--course)
-7. [[All Courses by Label](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#7-all-courses-by-label)](#7-all-courses-by-label)
-8. [[Encoding Maps](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#8-encoding-maps)](#8-encoding-maps)
-9. [[How Prediction Works](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#9-how-prediction-works)](#9-how-prediction-works)
-10. [[Training Data Summary](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#10-training-data-summary)](#10-training-data-summary)
-11. [[File Reference](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#11-file-reference)](#11-file-reference)
-12. [[How to Run](https://claude.ai/chat/8baeb7cc-4563-473b-ad76-db431053ea4e#12-how-to-run)](#12-how-to-run)
-
----
 
 ## 1. System Overview
 
