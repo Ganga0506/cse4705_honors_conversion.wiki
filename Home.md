@@ -12,7 +12,6 @@ The project:
 ## Quick Links
 📁 Quick Links  
 - [[Dataset Details | Dataset Details ]]
-- [[Data Cleaning & Preprocessing | Data Cleaning & Preprocessing ]]
 - [[Neural Network Model | Neural Network Model]]
 - [[Decision Tree Model | Decision Tree Model]]
 - [[Performance Comparison | Performance Comparison]]
